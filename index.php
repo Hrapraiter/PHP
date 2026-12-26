@@ -14,6 +14,7 @@
         <li><a href="03-Arrays/Arrays.php"> Массивы  </a></li>
         <li><a href="03-Arrays/ArraysHW.php"> Массивы Домашняя Работа </a></li>
         <li><a href="04-Functions/Functions.php"> Функции  </a></li>
+        <li><a href="05-Organization/index.php"> Разделение на файлы  </a></li>
     </ol>
 </body>
 </html>

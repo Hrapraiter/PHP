@@ -1,6 +1,12 @@
 ﻿<?php
     $title = 'Массивы';
 
+
+    function cmp($a , $b):int
+    {
+        if ($a==$b)return 0;
+        return $a > $b ? 1 : -1;
+    };
 ?>
 
 <!DOCTYPE html>
@@ -14,17 +20,30 @@
     <h1><?=$title?></h1>
     <pre>
     <?php
-        $arr1 = array(3,5,8,13,21);
+        $arr1 = array(3,5,8,13,21,0, 1 , 1 , 2);
         echo '<br>';
         //var_dump($arr1);
         $arr1[] = 33;
         $arr1[] = 55;
         $arr1[] = 89;
-
+        array_unshift($arr1, 144, 233 ,377);
+        //array_unshift($arr1 , 0, 1 , 1 , 2);
         for($i = 0;$i < count($arr1);$i++)
         {
             echo $arr1[$i] . "\t";
         }
+        echo '<br>';
+        array_shift($arr1);
+        for($i = 0;$i < count($arr1);$i++)
+        {
+            echo $arr1[$i] . "\t";
+        }
+        echo '<br>';
+        $indexes = array_keys($arr1);
+        foreach($indexes as $key)echo "{$key}\t";
+        
+        echo '<br>';
+        
         echo '<br>';
         $arr2 = 
         [
@@ -49,9 +68,15 @@
             'Апрель'    => 4,
             'Май'       => 5,
         );
+        //sort($arr1);
+        uasort($arr1 , 'cmp');
+        echo join("\t" , $arr1). '<br>';
+        /*
         var_dump($map1);
-        echo $map1['Май'];
-
+        echo $map1['Май'];echo '<br>';
+        echo array_key_exists("Май" , $map1) . '<br>';
+        echo in_array(3 , $map1) . '<br>';
+        var_dump(array_merge($arr1 , $map1));
         $i_arr_2 = 
         [
             [0, 1, 1, 2],
@@ -79,6 +104,7 @@
             echo '<br>';
         }
         unset($_arr);
+        */
     ?>
     </pre>
 </body>

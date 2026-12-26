@@ -44,6 +44,10 @@
     {
         echo $value . '<br>';
     }
+    function Factorial(int $n):int
+    {
+        return n < 0 ? 0 : $n <= 1 ? 1 : $n * Factorial($n-1);
+    }
 ?>
 
 <!DOCTYPE html>
@@ -84,6 +88,8 @@
         <pre>
         <br>
         <?php
+            echo '<br>';
+            echo 'n : ' . Factorial(5) . '<br>';
             var_dump($_ENV);
         ?>
         </pre>

@@ -130,7 +130,6 @@
             return 1 / $deliter;
         }
     }
-    
     function FibonacciL_helper(int $max ,int $prev = 0 ,int $now = 1):array
     {
         $next = $prev + $now;
@@ -206,7 +205,7 @@
             var_dump($test);
 
             printLine('Factorial  : ' , Factorial(20));
-            printLine('Power      : ' , Power(3.25 , 3));
+            printLine('Power      : ' , Power(2 , -3));
             printLine('<br>');
             printLine('FibonacciL : ');
             var_dump(FibonacciL(13));
