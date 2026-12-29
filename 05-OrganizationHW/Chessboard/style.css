@@ -1,0 +1,39 @@
+﻿.chessboard
+{
+    border-spacing: unset;
+
+    tbody
+    {
+        --cell-size: 50px;
+    }
+
+    .cell
+    {
+        min-width: var(--cell-size);
+        height: var(--cell-size);
+    }
+
+    .black
+    {
+        background-color: chocolate;
+    }
+
+    .white
+    {
+        background-color: navajowhite;
+    }
+
+    .symbol
+    {
+        background-color: black;
+        color: white;
+        text-align: center;
+        min-width:calc(var(--cell-size)/2.5);
+        min-height:calc(var(--cell-size)/2.5);
+        > div
+        {
+            font-weight: bold;
+            font-size:calc(var(--cell-size)/3);
+        }
+    }
+}

@@ -1,0 +1,31 @@
+﻿.triangle-pascal-container
+{
+    
+}
+.triangle-pascal-line
+{
+    display: flex;
+    --elem-size: 30px;
+}
+.triangle-pascal-elem, .triangle-pascal-elem-empty
+{
+    min-width: var(--elem-size);
+    min-height: calc(var(--elem-size)/2);
+}
+.triangle-pascal-elem
+{
+    display:flex;
+    border: solid 1px;
+    background-color:palegreen;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+}
+.triangle-pascal-elem-empty
+{
+    background-color:transparent;
+}
+.triangle-pascal-space
+{
+    min-width: calc(var(--elem-size)/2);
+}
